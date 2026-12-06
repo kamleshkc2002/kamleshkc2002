@@ -11,7 +11,6 @@
 </p>
 
 <p>
-  <a href="https://twitter.com/KamleshChhetty"><img src="https://img.shields.io/twitter/follow/KamleshChhetty?style=social" alt="Twitter" /></a>
   <a href="https://www.linkedin.com/in/kamleshchhetty/"><img src="https://img.shields.io/badge/LinkedIn-kamleshchhetty-blue?style=flat-square&logo=Linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:kamleshkc2002@gmail.com"><img src="https://img.shields.io/badge/Email-kamleshkc2002@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/kamleshkc2002"><img src="https://img.shields.io/github/followers/kamleshkc2002?label=follow&style=social" alt="GitHub" /></a>
@@ -94,10 +93,8 @@ Whether you want to talk backend architecture, distributed systems, AWS, AI, ope
 
 <div align="center">
 
-[![Twitter](https://img.shields.io/badge/Twitter-@KamleshChhetty-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/KamleshChhetty)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-kamleshchhetty-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kamleshchhetty/)
 [![Email](https://img.shields.io/badge/Email-kamleshkc2002@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kamleshkc2002@gmail.com)
-[![Official GitHub](https://img.shields.io/badge/Official_GitHub-@kamleshchhetty-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kamleshchhetty)
 
 </div>
 
