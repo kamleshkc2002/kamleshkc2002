@@ -60,14 +60,13 @@ class KamleshKumarChhetty:
 
 ### `ls ~/projects` // Selected Projects
 
-- **[Project One](#)** <!-- TODO: replace with repo URL and real name -->
-  One-line outcome: what it does and the measurable impact (scale, latency, users). `Tech · Stack`
+- **[Kestrel](https://github.com/kamleshkc2002/kestrel)** — local-first, capability-aware utility host for Linux desktops: clipboard history, OCR screenshots, audio routing, and system monitoring in one app. `Rust · GTK4 · Linux`
 
-- **[Project Two](#)** <!-- TODO: replace with repo URL and real name -->
-  One-line outcome: what it does and the measurable impact (scale, latency, users). `Tech · Stack`
+- **[Vacation Planner](https://kamleshkc2002.github.io/vacation-planner/)** — lightweight trip planner for activities and day-by-day decisions. `HTML · CSS · JavaScript`
 
-- **[Project Three](#)** <!-- TODO: replace with repo URL and real name -->
-  One-line outcome: what it does and the measurable impact (scale, latency, users). `Tech · Stack`
+- **[Coupon Clipper Extension](https://github.com/kamleshkc2002/coupon-clipper-extension)** — browser extension for clipping visible digital coupons and card-linked offers. `JavaScript · Chrome · Firefox`
+
+- **[Personal Website](https://github.com/kamleshkc2002/kamleshkc2002.github.io)** — minimal home base for projects, notes, and contact links. `Astro · CSS`
 
 ---
 
