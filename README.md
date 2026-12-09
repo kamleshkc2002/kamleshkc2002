@@ -49,12 +49,25 @@ class KamleshKumarChhetty:
 
 ---
 
-### 🎯 Current Focus
+### `cat focus.md` // Current Focus
 
 - Building scalable backend & distributed systems that support real-world customer engagement
 - Applying AI to **developer productivity, automation, and product experiences**
 - Writing reliable, observable services — API design to deployment primitives
 - Learning emerging tech in public and building with strong architecture
+
+---
+
+### `ls ~/projects` // Selected Projects
+
+- **[Project One](#)** <!-- TODO: replace with repo URL and real name -->
+  One-line outcome: what it does and the measurable impact (scale, latency, users). `Tech · Stack`
+
+- **[Project Two](#)** <!-- TODO: replace with repo URL and real name -->
+  One-line outcome: what it does and the measurable impact (scale, latency, users). `Tech · Stack`
+
+- **[Project Three](#)** <!-- TODO: replace with repo URL and real name -->
+  One-line outcome: what it does and the measurable impact (scale, latency, users). `Tech · Stack`
 
 ---
 
@@ -76,25 +89,12 @@ class KamleshKumarChhetty:
 
 ---
 
-### 📊 GitHub Activity
+### `git log --oneline` // GitHub Activity
 
 <div align="center">
 
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kamleshkc2002&theme=tokyo-night&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
----
-
-### 🤝 Let's Connect
-
-Whether you want to talk backend architecture, distributed systems, AWS, AI, open source, or just say hi — my inbox is open.
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-kamleshchhetty-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kamleshchhetty/)
-[![Email](https://img.shields.io/badge/Email-kamleshkc2002@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kamleshkc2002@gmail.com)
+<img src="https://streak-stats.demolab.com/?user=kamleshkc2002&theme=tokyo-night&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
