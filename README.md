@@ -12,7 +12,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/kamleshchhetty/"><img src="https://img.shields.io/badge/LinkedIn-kamleshchhetty-blue?style=flat-square&logo=Linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:kamleshkc2002@gmail.com"><img src="https://img.shields.io/badge/Email-kamleshkc2002@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:kamleshkc2002@proton.me"><img src="https://img.shields.io/badge/Email-kamleshkc2002@proton.me-6D4AFF?style=flat-square&logo=proton&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/kamleshkc2002"><img src="https://img.shields.io/github/followers/kamleshkc2002?label=follow&style=social" alt="GitHub" /></a>
 </p>
 
