@@ -12,7 +12,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/kamleshchhetty/"><img src="https://img.shields.io/badge/LinkedIn-kamleshchhetty-blue?style=flat-square&logo=Linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:kamleshkc2002@gmail.com"><img src="https://img.shields.io/badge/Email-kamleshkc2002@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:kamleshkc2002@proton.me"><img src="https://img.shields.io/badge/Email-kamleshkc2002@proton.me-6D4AFF?style=flat-square&logo=proton&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/kamleshkc2002"><img src="https://img.shields.io/github/followers/kamleshkc2002?label=follow&style=social" alt="GitHub" /></a>
 </p>
 
@@ -49,12 +49,24 @@ class KamleshKumarChhetty:
 
 ---
 
-### 🎯 Current Focus
+### `cat focus.md` // Current Focus
 
 - Building scalable backend & distributed systems that support real-world customer engagement
 - Applying AI to **developer productivity, automation, and product experiences**
 - Writing reliable, observable services — API design to deployment primitives
 - Learning emerging tech in public and building with strong architecture
+
+---
+
+### `ls ~/projects` // Selected Projects
+
+- **[Kestrel](https://github.com/kamleshkc2002/kestrel)** — local-first, capability-aware utility host for Linux desktops: clipboard history, OCR screenshots, audio routing, and system monitoring in one app. `Rust · GTK4 · Linux`
+
+- **[Vacation Planner](https://kamleshkc2002.github.io/vacation-planner/)** — lightweight trip planner for activities and day-by-day decisions. `HTML · CSS · JavaScript`
+
+- **[Coupon Clipper Extension](https://github.com/kamleshkc2002/coupon-clipper-extension)** — browser extension for clipping visible digital coupons and card-linked offers. `JavaScript · Chrome · Firefox`
+
+- **[Personal Website](https://github.com/kamleshkc2002/kamleshkc2002.github.io)** — minimal home base for projects, notes, and contact links. `Astro · CSS`
 
 ---
 
@@ -76,25 +88,12 @@ class KamleshKumarChhetty:
 
 ---
 
-### 📊 GitHub Activity
+### `git log --oneline` // GitHub Activity
 
 <div align="center">
 
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kamleshkc2002&theme=tokyo-night&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
----
-
-### 🤝 Let's Connect
-
-Whether you want to talk backend architecture, distributed systems, AWS, AI, open source, or just say hi — my inbox is open.
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-kamleshchhetty-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kamleshchhetty/)
-[![Email](https://img.shields.io/badge/Email-kamleshkc2002@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kamleshkc2002@gmail.com)
+<img src="https://streak-stats.demolab.com/?user=kamleshkc2002&theme=tokyo-night&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
