@@ -7,7 +7,7 @@
 ### Senior Software Engineer · Backend & Distributed Systems · AI, Infrastructure & Messaging Platforms
 
 <p>
-  <em>I build reliable systems that scale — and tools that let people sleep.</em>
+  <em>I build reliable systems that scale — and the tooling that makes them boring to operate.</em>
 </p>
 
 <p>
